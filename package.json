@@ -1,0 +1,29 @@
+{
+  "name": "piano-engine-rebuilt-reference-waterfall-v13",
+  "version": "0.13.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:ui": "vitest --ui"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "jszip": "latest",
+    "opensheetmusicdisplay": "latest",
+    "pixi.js": "7.4.2"
+  },
+  "devDependencies": {
+    "typescript": "latest",
+    "vitest": "latest",
+    "@vitest/ui": "latest",
+    "jsdom": "latest"
+  }
+}
